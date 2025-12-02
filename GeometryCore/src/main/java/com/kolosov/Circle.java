@@ -16,4 +16,8 @@ public class Circle extends Geometry {
     public double perimeter() {
         return 2 * Math.PI * radius;
     }
+
+    public double getRadius() {
+        return radius;
+    }
 }
