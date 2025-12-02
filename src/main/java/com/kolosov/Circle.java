@@ -1,7 +1,7 @@
 package com.kolosov;
 
 public class Circle extends Geometry {
-    private double radius;
+    private final double radius;
 
     public Circle(double radius) {
         this.radius = radius;

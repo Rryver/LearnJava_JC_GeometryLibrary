@@ -1,9 +1,9 @@
 package com.kolosov;
 
 public class Triangle extends Geometry {
-    private double sideMain;
-    private double side2;
-    private double side3;
+    private final double sideMain;
+    private final double side2;
+    private final double side3;
 
     public Triangle(double sideMain, double side2, double side3) {
         this.sideMain = sideMain;
